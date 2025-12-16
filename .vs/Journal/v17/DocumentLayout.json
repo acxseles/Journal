@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|c:\\users\\danip\\desktop\\\u0443\u0448\u0430\u043A\u043E\u0432\\journal\\journal\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|solutionrelative:journal\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|c:\\users\\danip\\desktop\\\u0443\u0448\u0430\u043A\u043E\u0432\\journal\\journal\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|solutionrelative:journal\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|c:\\users\\danip\\desktop\\\u0443\u0448\u0430\u043A\u043E\u0432\\journal\\journal\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|solutionrelative:journal\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|c:\\users\\danip\\desktop\\\u0443\u0448\u0430\u043A\u043E\u0432\\journal\\journal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|solutionrelative:journal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|c:\\users\\danip\\desktop\\\u0443\u0448\u0430\u043A\u043E\u0432\\journal\\journal\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|solutionrelative:journal\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|c:\\users\\danip\\desktop\\\u0443\u0448\u0430\u043A\u043E\u0432\\journal\\journal\\services\\journalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|solutionrelative:journal\\services\\journalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|c:\\users\\danip\\desktop\\\u0443\u0448\u0430\u043A\u043E\u0432\\journal\\journal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|solutionrelative:journal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|c:\\users\\danip\\desktop\\\u0443\u0448\u0430\u043A\u043E\u0432\\journal\\journal\\models\\classjournal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35048314-0592-418B-8BF5-234E19381DD3}|Journal\\Journal.csproj|solutionrelative:journal\\models\\classjournal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Journal\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Journal\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T18:23:34.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Journal\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Journal\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T18:23:31.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Journal\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Journal\\Pages\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T18:00:17.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Journal\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Journal\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:58:54.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JournalService.cs",
+              "DocumentMoniker": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Services\\JournalService.cs",
+              "RelativeDocumentMoniker": "Journal\\Services\\JournalService.cs",
+              "ToolTip": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Services\\JournalService.cs",
+              "RelativeToolTip": "Journal\\Services\\JournalService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAWwCcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:56:03.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Program.cs",
+              "RelativeDocumentMoniker": "Journal\\Program.cs",
+              "ToolTip": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Program.cs",
+              "RelativeToolTip": "Journal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:55:27.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\appsettings.json",
+              "RelativeDocumentMoniker": "Journal\\appsettings.json",
+              "ToolTip": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\appsettings.json",
+              "RelativeToolTip": "Journal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-16T17:54:22.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClassJournal.cs",
+              "DocumentMoniker": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Models\\ClassJournal.cs",
+              "RelativeDocumentMoniker": "Journal\\Models\\ClassJournal.cs",
+              "ToolTip": "C:\\Users\\danip\\Desktop\\\u0423\u0448\u0430\u043A\u043E\u0432\\Journal\\Journal\\Models\\ClassJournal.cs",
+              "RelativeToolTip": "Journal\\Models\\ClassJournal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:50:20.839Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
